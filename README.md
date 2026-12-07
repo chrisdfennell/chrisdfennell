@@ -8,10 +8,32 @@ Software, from one root. Products for businesses and players, mods for farmers, 
 
 <br clear="left">
 
-- **[Pawbulous](https://pawbulo.us)**: booking, daycare, boarding and the front desk for grooming salons.
-- **[GameLaunch](https://chrisdfennell.github.io/gamelaunch-site/)**: a game launcher for Android that plays like a game.
-- **[DTM Mods](https://dtmmods.com)**: Farming Simulator 25 mods, built and tested on our own server.
-- **Free tools**: [Pickets](https://chrisdfennell.github.io/Pickets/), [Skein](https://chrisdfennell.github.io/Skein/), [LabbyTwo](https://github.com/chrisdfennell/LabbyTwo), [Lumina](https://github.com/chrisdfennell/lumina), [Show The Steps](https://showthesteps.org) and more, pinned below.
-- **Garmin**: watch faces and apps on the [Connect IQ store](https://apps.garmin.com/developer/4358f092-47c7-4a57-b3ac-e19d4bfc6790/apps).
+[![downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchrisdfennell.github.io%2Fdata%2Fstats.json&query=%24.total&label=downloads&style=for-the-badge&labelColor=0E1C16&color=96C96E)](https://chrisdfennell.github.io/#free)
+[![Garmin installs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchrisdfennell.github.io%2Fdata%2Fstats.json&query=%24.garmin_installs&label=Garmin installs&style=for-the-badge&labelColor=0E1C16&color=F2C94C&suffix=%2B)](https://apps.garmin.com/developer/4358f092-47c7-4a57-b3ac-e19d4bfc6790/apps)
+[![Pickets stars](https://img.shields.io/github/stars/chrisdfennell/Pickets?label=Pickets%20stars&style=for-the-badge&labelColor=0E1C16&color=F2C94C)](https://github.com/chrisdfennell/Pickets)
+[![DTM Mods repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchrisdfennell.github.io%2Fdata%2Fstats.json&query=%24.dtm_repos&label=DTM Mods repos&style=for-the-badge&labelColor=0E1C16&color=2F6E30)](https://dtmmods.com)
+
+## Products
+
+| | |
+|---|---|
+| **[Pawbulous](https://pawbulo.us)** | Booking, daycare, boarding and the front desk for grooming salons, with live grooming stages and a free portal for pet parents. 14-day free trial. |
+| **[GameLaunch](https://chrisdfennell.github.io/gamelaunch-site/)** | A game launcher for Android that plays like a game: XP for every session, trophies, themes. No ads, no account. Coming to Google Play. |
+| **[DTM Mods](https://dtmmods.com)** | Farming Simulator 25 mods built and tested on our own server: AutoDrive Overdrive, FarmOps, Searchables, Pallet Depot, Yield Protection and more. |
+
+## Free tools
+
+| | | |
+|---|---|---|
+| **[Pickets](https://chrisdfennell.github.io/Pickets/)** | Organizes your Windows desktop into fences | ![downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchrisdfennell.github.io%2Fdata%2Fstats.json&query=%24.repos.Pickets&label=downloads&style=flat-square&labelColor=0E1C16&color=96C96E) |
+| **[LabbyTwo](https://github.com/chrisdfennell/LabbyTwo/releases/latest)** | A home lab start page where nothing is hardcoded | ![downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchrisdfennell.github.io%2Fdata%2Fstats.json&query=%24.repos.LabbyTwo&label=downloads&style=flat-square&labelColor=0E1C16&color=96C96E) |
+| **[Skein](https://chrisdfennell.github.io/Skein/)** | A fast, keyboard-friendly desktop Reddit client for Windows | ![downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchrisdfennell.github.io%2Fdata%2Fstats.json&query=%24.repos.Skein&label=downloads&style=flat-square&labelColor=0E1C16&color=96C96E) |
+| **[Lumina](https://github.com/chrisdfennell/lumina/releases/latest)** | Live wallpaper engine for Windows 11 | ![downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchrisdfennell.github.io%2Fdata%2Fstats.json&query=%24.repos.lumina&label=downloads&style=flat-square&labelColor=0E1C16&color=96C96E) |
+| **[Rust & Rivets](https://chrisdfennell.github.io/rust-and-rivets/)** | A dieselpunk roguelike deckbuilder you play in the browser | ▶ play |
+| **[Show The Steps](https://showthesteps.org)** | Step-by-step math helpers, early grades to first-year college | free |
+| **[Cribbage Online](https://chrisdfennell.github.io/cribbage-online/)** | Browser cribbage for 2-4 players | ▶ play |
+| **[Garmin watch faces](https://apps.garmin.com/developer/4358f092-47c7-4a57-b3ac-e19d4bfc6790/apps)** | 16 watch faces and apps on the Connect IQ store | ![Garmin installs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchrisdfennell.github.io%2Fdata%2Fstats.json&query=%24.garmin_installs&label=installs&style=flat-square&labelColor=0E1C16&color=F2C94C&suffix=%2B) |
+
+<sub>Downloads are GitHub release downloads; Garmin installs are the Connect IQ store's own rounded counts. Both refresh every 6 hours.</sub>
 
 [YouTube](https://www.youtube.com/@FennellSoftwareSolutions) · [Email](https://chrisdfennell.github.io/#contact)
