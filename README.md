@@ -9,9 +9,9 @@ Software, from one root. Products for businesses and players, mods for farmers, 
 <br clear="left">
 
 [![downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchrisdfennell.github.io%2Fdata%2Fstats.json&query=%24.total&label=downloads&style=for-the-badge&labelColor=0E1C16&color=96C96E)](https://chrisdfennell.github.io/#free)
-[![Garmin installs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchrisdfennell.github.io%2Fdata%2Fstats.json&query=%24.garmin_installs&label=Garmin installs&style=for-the-badge&labelColor=0E1C16&color=F2C94C&suffix=%2B)](https://apps.garmin.com/developer/4358f092-47c7-4a57-b3ac-e19d4bfc6790/apps)
+[![Garmin installs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchrisdfennell.github.io%2Fdata%2Fstats.json&query=%24.garmin_installs&label=Garmin%20installs&style=for-the-badge&labelColor=0E1C16&color=F2C94C&suffix=%2B)](https://apps.garmin.com/developer/4358f092-47c7-4a57-b3ac-e19d4bfc6790/apps)
 [![Pickets stars](https://img.shields.io/github/stars/chrisdfennell/Pickets?label=Pickets%20stars&style=for-the-badge&labelColor=0E1C16&color=F2C94C)](https://github.com/chrisdfennell/Pickets)
-[![DTM Mods repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchrisdfennell.github.io%2Fdata%2Fstats.json&query=%24.dtm_repos&label=DTM Mods repos&style=for-the-badge&labelColor=0E1C16&color=2F6E30)](https://dtmmods.com)
+[![DTM Mods repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchrisdfennell.github.io%2Fdata%2Fstats.json&query=%24.dtm_repos&label=DTM%20Mods%20repos&style=for-the-badge&labelColor=0E1C16&color=2F6E30)](https://dtmmods.com)
 
 ## Products
 
