@@ -1,8 +1,8 @@
 <img src="https://chrisdfennell.github.io/img/icon-180.png" alt="" width="64" align="left">
 
-### Chris Fennell · Fennell Software Solutions
+### Chris Fennell · Fennell Software Solutions · N3A Studios
 
-Software, from one root. Products for businesses and players, mods for farmers, and free tools for everyone.
+Software, from one root. Products for businesses and players, mods for farmers, and free tools for everyone. Games with [N3A Studios](https://n3astudios.com).
 
 **[chrisdfennell.github.io](https://chrisdfennell.github.io/)** has all of it in one place.
 
@@ -13,13 +13,22 @@ Software, from one root. Products for businesses and players, mods for farmers, 
 [![Pickets stars](https://img.shields.io/github/stars/chrisdfennell/Pickets?label=Pickets%20stars&style=for-the-badge&labelColor=0E1C16&color=F2C94C)](https://github.com/chrisdfennell/Pickets)
 [![DTM Mods repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchrisdfennell.github.io%2Fdata%2Fstats.json&query=%24.dtm_repos&label=DTM%20Mods%20repos&style=for-the-badge&labelColor=0E1C16&color=2F6E30)](https://dtmmods.com)
 
+## N3A Studios
+
+**[n3astudios.com](https://n3astudios.com)** · [GitHub](https://github.com/N3A-Studios)
+
+Three people making video games. N3A is short for Not AAA.
+
+| | |
+|---|---|
+| **[No Bucks Given](https://playnobucksgiven.com)** | You're a bush. The deer want to eat you. You've had enough. A silly survivor game across eight hilly places, from the Meadow to the Moon. An idea by Stephen. Coming to Steam and Android in 2027, with a free demo out now. |
+
 ## Products
 
 | | |
 |---|---|
 | **[Pawbulous](https://pawbulo.us)** | Booking, daycare, boarding and the front desk for grooming salons, with live grooming stages and a free portal for pet parents. 14-day free trial. |
 | **[GameLaunch](https://chrisdfennell.github.io/gamelaunch-site/)** | A game launcher for Android that plays like a game: XP for every session, trophies, themes. No ads, no account. Coming to Google Play. |
-| **[No Bucks Given](https://playnobucksgiven.com)** | You're a bush. The deer want to eat you. You've had enough. A silly survivor game across eight hilly places, from the Meadow to the Moon. An idea by Stephen. Coming to Steam and Google Play. |
 | **[DTM Mods](https://dtmmods.com)** | Farming Simulator 25 mods built and tested on our own server: AutoDrive Overdrive, FarmOps, Searchables, Pallet Depot, Yield Protection and more. |
 
 ## Free tools
